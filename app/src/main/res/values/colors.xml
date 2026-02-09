@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_dark">#3700B3</color>
+    <color name="primary_light">#BB86FC</color>
+    <color name="primary_variant">#3700B3</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#03DAC6</color>
+    <color name="secondary_dark">#018786</color>
+    <color name="secondary_light">#66FFF9</color>
+    <color name="secondary_variant">#018786</color>
+
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dark">#1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_disabled">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Score Colors -->
+    <color name="score_excellent">#4CAF50</color>
+    <color name="score_good">#8BC34A</color>
+    <color name="score_fair">#FF9800</color>
+    <color name="score_poor">#F44336</color>
+    <color name="ic_launcher_background">#6200EE</color>
+
+    <!-- Difficulty Colors -->
+    <color name="difficulty_beginner">#4CAF50</color>
+    <color name="difficulty_intermediate">#FF9800</color>
+    <color name="difficulty_advanced">#F44336</color>
+
+    <!-- Feedback Colors -->
+    <color name="feedback_info">#2196F3</color>
+    <color name="feedback_warning">#FF9800</color>
+    <color name="feedback_critical">#F44336</color>
+
+    <!-- UI Elements -->
+    <color name="divider">#E0E0E0</color>
+    <color name="icon_tint">#757575</color>
+    <color name="overlay_dark">#CC000000</color>
+    <color name="overlay_light">#80FFFFFF</color>
+
+    <!-- Transparent -->
+    <color name="transparent">#00000000</color>
+</resources>

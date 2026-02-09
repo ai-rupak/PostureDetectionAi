@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Pose Detection AI</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="retry">Retry</string>
+    <string name="continue_text">Continue</string>
+    <string name="skip">Skip</string>
+    <string name="done">Done</string>
+
+    <!-- Pose Selection -->
+    <string name="select_pose">Select Your Pose</string>
+    <string name="start_practice">Start Practice</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="no_poses_found">No poses found</string>
+    <string name="pose_selected">Selected: %s</string>
+
+    <!-- Calibration -->
+    <string name="camera_setup">Camera Setup</string>
+    <string name="start_calibration">Start Calibration</string>
+    <string name="skip_calibration">Skip Calibration</string>
+    <string name="calibration_complete">Calibration Complete!</string>
+    <string name="calibration_failed">Calibration Failed</string>
+    <string name="calibration_instructions">Position your device 6-8 feet away and ensure your full body is visible</string>
+    <string name="get_ready">Get Ready...</string>
+    <string name="capturing">Capturing...</string>
+    <string name="processing">Processing...</string>
+    <string name="hold_position">Hold your position</string>
+    <string name="analyzing">Analyzing your measurements</string>
+
+    <!-- Live Feedback -->
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="stop">Stop</string>
+    <string name="toggle_overlay">Toggle Overlay</string>
+    <string name="corrections">Corrections</string>
+    <string name="score">Score</string>
+    <string name="alignment">Alignment</string>
+    <string name="stability">Stability</string>
+    <string name="duration">Duration</string>
+    <string name="pose_status">Pose Status</string>
+
+    <!-- Session Summary -->
+    <string name="session_complete">Session Complete!</string>
+    <string name="average_score">Avg. Score</string>
+    <string name="performance_excellent">Excellent!</string>
+    <string name="performance_great">Great job!</string>
+    <string name="performance_good">Good effort!</string>
+    <string name="performance_keep_practicing">Keep practicing!</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission is required</string>
+    <string name="camera_permission_denied">Camera permission was denied</string>
+    <string name="grant_permission">Grant Permission</string>
+
+    <!-- Errors -->
+    <string name="error_loading_poses">Failed to load poses</string>
+    <string name="error_camera_init">Failed to initialize camera</string>
+    <string name="error_pose_detection">Pose detection error</string>
+    <string name="error_generic">An error occurred. Please try again.</string>
+
+    <!-- Content Descriptions -->
+    <string name="pose_image">Pose illustration</string>
+    <string name="category">Category</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="timer">Timer</string>
+    <string name="calibration_icon">Calibration icon</string>
+    <string name="success_icon">Success icon</string>
+    <string name="error_icon">Error icon</string>
+</resources>
